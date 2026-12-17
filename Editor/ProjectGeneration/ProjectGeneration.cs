@@ -535,8 +535,8 @@ namespace RSCodeEditor
         {
             var sb = new StringBuilder();
             sb.Append(k_WindowsNewline);
-            sb.Append("Microsoft Visual Studio Solution File, Format Version 11.00").Append(k_WindowsNewline);
-            sb.Append("# Visual Studio 2010").Append(k_WindowsNewline);
+            sb.Append("Microsoft Visual Studio Solution File, Format Version 12.00").Append(k_WindowsNewline);
+            sb.Append("# Visual Studio 15").Append(k_WindowsNewline);
 
             var projectEntries = new List<(string Name, string Guid)>();
 
@@ -544,11 +544,10 @@ namespace RSCodeEditor
             {
                 var projectName = m_AssemblyNameProvider.GetProjectName(island.name, island.defines);
                 var projectGuid = m_GUIDGenerator.ProjectGuid(m_ProjectName, projectName);
-                var solutionGuid = m_GUIDGenerator.SolutionGuid(m_ProjectName, "cs");
 
                 projectEntries.Add((projectName, projectGuid));
 
-                sb.Append("Project(\"{").Append(solutionGuid).Append("}\") = \"")
+                sb.Append("Project(\"").Append(k_CSharpProjectTypeGuid).Append("\") = \"")
                     .Append(projectName).Append("\", \"")
                     .Append(projectName).Append(".csproj\", \"{")
                     .Append(projectGuid).Append("}\"")
