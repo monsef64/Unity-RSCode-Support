@@ -2,6 +2,11 @@
 
 All notable changes to this package will be documented in this file.
 
+## [1.0.2] - 2026-12-17
+
+### Fixed
+- Set `<UnityProjectGeneratorVersion>` to `2.0.22` (minimum required by C# Dev Kit / Unity extension is `2.0.20`) and added `<ProjectCapability Include="Unity" />` so C# Dev Kit and Roslyn load Unity `.csproj` files into the workspace instead of reporting `"The active document is not part of the open workspace"`.
+
 ## [1.0.1] - 2026-12-17
 
 ### Fixed

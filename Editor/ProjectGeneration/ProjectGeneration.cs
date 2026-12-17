@@ -400,11 +400,15 @@ namespace RSCodeEditor
             sb.Append("  <PropertyGroup>").Append(k_WindowsNewline);
             sb.Append("    <ProjectTypeGuids>").Append(k_UnityProjectTypeGuid).Append(";").Append(k_CSharpProjectTypeGuid).Append("</ProjectTypeGuids>").Append(k_WindowsNewline);
             sb.Append("    <UnityProjectGenerator>Package</UnityProjectGenerator>").Append(k_WindowsNewline);
-            sb.Append("    <UnityProjectGeneratorVersion>1.0.0</UnityProjectGeneratorVersion>").Append(k_WindowsNewline);
+            sb.Append("    <UnityProjectGeneratorVersion>2.0.22</UnityProjectGeneratorVersion>").Append(k_WindowsNewline);
             sb.Append("    <UnityProjectType>").Append(unityProjectType).Append("</UnityProjectType>").Append(k_WindowsNewline);
             sb.Append("    <UnityBuildTarget>").Append(EditorUserBuildSettings.activeBuildTarget).Append(":").Append((int)EditorUserBuildSettings.activeBuildTarget).Append("</UnityBuildTarget>").Append(k_WindowsNewline);
             sb.Append("    <UnityVersion>").Append(Application.unityVersion.EscapeXml()).Append("</UnityVersion>").Append(k_WindowsNewline);
             sb.Append("  </PropertyGroup>").Append(k_WindowsNewline);
+
+            sb.Append("  <ItemGroup>").Append(k_WindowsNewline);
+            sb.Append("    <ProjectCapability Include=\"Unity\" />").Append(k_WindowsNewline);
+            sb.Append("  </ItemGroup>").Append(k_WindowsNewline);
 
             // Compile & Non-compile files
             sb.Append("  <ItemGroup>").Append(k_WindowsNewline);
