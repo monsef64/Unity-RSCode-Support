@@ -2,6 +2,11 @@
 
 All notable changes to this package will be documented in this file.
 
+## [1.0.1] - 2026-12-17
+
+### Fixed
+- Fixed `.sln` project type GUID to use the standard C# project type GUID (`{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}`) and Visual Studio Solution Format Version `12.00` so Roslyn, C#, C# Dev Kit, and Unity extensions load `.csproj` files and provide IntelliSense/autocompletion.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
