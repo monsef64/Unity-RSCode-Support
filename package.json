@@ -1,0 +1,26 @@
+{
+  "name": "com.monsef64.ide.rscode",
+  "version": "1.0.0",
+  "displayName": "RSCode Editor",
+  "description": "Code editor integration for supporting RSCode as a code editor for Unity. Adds automatic RSCode detection, C# project/solution generation, and workspace configuration for Unity, C#, and .NET extensions.",
+  "unity": "2020.3",
+  "keywords": [
+    "rscode",
+    "vscode",
+    "ide",
+    "editor",
+    "code",
+    "csharp",
+    "dotnet",
+    "unity"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monsef64/Unity-RSCode-Support.git"
+  },
+  "author": {
+    "name": "monsef64",
+    "url": "https://github.com/monsef64"
+  },
+  "dependencies": {}
+}
